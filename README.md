@@ -36,8 +36,8 @@ I am a passionate **Front-End Developer** specializing in creating interactive u
 ## 📈 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=feastskn&show_icons=true&theme=tokyonight&count_private=true" alt="İbrahim's GitHub Stats" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=feastskn&layout=compact&theme=tokyonight" alt="Top Languages" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ibrahimtskn0&show_icons=true&theme=tokyonight&count_private=true" alt="İbrahim's GitHub Stats" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahimtskn0&layout=compact&theme=tokyonight" alt="Top Languages" height="180px"/>
 </p>
 
 ---

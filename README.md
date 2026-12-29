@@ -2,6 +2,7 @@
 
 <p align="left">
   <a href="https://feastskn.com" target="_blank"><img src="https://img.shields.io/badge/feastskn.com-1A1E29?style=for-the-badge" alt="feastskn.com"></a>
+  <a href="https://kick.com/feastskn" target="_blank"><img src="https://img.shields.io/badge/Kick-feastskn-53FC18?style=for-the-badge&logo=kick&logoColor=black" alt="Kick: feastskn"></a>
   <a href="https://linkedin.com/in/ibrahim-taşkın-5ab2922a7" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
@@ -11,7 +12,7 @@
 
 Kayseri'de **Bilgisayar Programcılığı** öğrencisiyim. Günlük işleri kolaylaştıran masaüstü ve web araçları yazıyorum, en çok **Go** ve web teknolojileriyle çalışıyorum.
 
-- 🎮 Kick'te yayın yapıyorum; yayın için sayaç, sohbet ve bildirim gibi kendi araçlarımı geliştiriyorum.
+- 🎮 [Kick'te yayın yapıyorum](https://kick.com/feastskn); yayın için sayaç, sohbet ve bildirim gibi kendi araçlarımı geliştiriyorum.
 - 🛠️ Go ile Windows masaüstü uygulamaları, HTML/CSS/JavaScript ile tarayıcıda çalışan araçlar yapıyorum.
 - 🎯 **Staj arıyorum** (Kayseri ya da uzaktan). İletişim için LinkedIn'den yazabilirsin.
 
